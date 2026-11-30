@@ -1,0 +1,23 @@
+# Build output
+build/
+build-debug/
+build-tsan/
+*.o
+*.out
+*.exe
+*.a
+*.so
+
+# Debug / profiling / logs
+*.dSYM/
+core
+vgcore.*
+*.log
+trace.txt
+test_logs/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
