@@ -248,7 +248,8 @@ syncsafe/
   LICENSE                  MIT license
   .gitignore               keeps build output and logs out of git
   .github/                 pull request + issue templates
-
+  docs/TEST_CASES.md       15 documented test cases
+  CONTRIBUTIONS.md         what each team member did
   docs/images/             screenshots used in this README
   scripts/run_tests.sh     runs every scenario N times and checks the result
   src/
@@ -275,6 +276,7 @@ syncsafe/
 
 ## 9. Documents
 
-
+* [CONTRIBUTIONS.md](CONTRIBUTIONS.md): what each team member did.
+* [docs/TEST_CASES.md](docs/TEST_CASES.md): the 15 documented test cases.
 * [docs/images/](docs/images/): screenshots used in this README.
 * `scripts/run_tests.sh`: runs every scenario many times and checks the results.
