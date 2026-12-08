@@ -248,7 +248,7 @@ syncsafe/
   LICENSE                  MIT license
   .gitignore               keeps build output and logs out of git
   .github/                 pull request + issue templates
-  docs/CODE_GUIDE.md       explanation of every file + viva questions
+
   docs/images/             screenshots used in this README
   scripts/run_tests.sh     runs every scenario N times and checks the result
   src/
@@ -275,6 +275,6 @@ syncsafe/
 
 ## 9. Documents
 
-* [docs/CODE_GUIDE.md](docs/CODE_GUIDE.md): explains every source file.
+
 * [docs/images/](docs/images/): screenshots used in this README.
 * `scripts/run_tests.sh`: runs every scenario many times and checks the results.
